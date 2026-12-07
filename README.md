@@ -58,22 +58,4 @@ The optional atlas script uses Matplotlib, GeoPandas and Pyogrio. Install **requ
     .\.venv\Scripts\python.exe -m pip install -r requirements-atlas.txt
     .\.venv\Scripts\python.exe make_atlas.py --root "D:\Data\Persian_Gulf" --output ".\Atlas"
 
-## Publish on GitHub
 
-1. Extract the source ZIP and upload the contents of its source directory to the repository root. This puts **README.md** and the source files on the default branch.
-2. Create a [GitHub Release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release), choose a tag such as **v1.0.0**, paste [the release notes](RELEASE_NOTES.md), and attach **Sentinel1OilSpillReviewer_Windows_x64.zip** under **Assets**.
-3. Share the release page so users can download the portable ZIP from **Assets**.
-
-This distribution contains application files only. Input imagery, Shapefiles, review history, and backups stay with the data workspace.
-
-## Sentinel-1 Oil Spill Reviewer for Windows x64
-
-- Paint polygons freehand or trim them with an eraser. Both tools use an adjustable radius in source-image pixels and support per-stroke undo.
-- The portable launcher chooses an available local port.
-- Review paired Sentinel-1 VV GeoTIFF and polygon Shapefile data in a local browser.
-- Adjust lower and upper percentiles for full-scene or viewport stretch, and control outline thickness.
-- Select candidates under a user-specified area threshold or drag a box to make a batch selection. Add polygons, edit vertices, and undo deletions before saving.
-- Save in place with backups, resume a persistent review queue, and rescan when new files arrive.
-- See a daily greeting, cumulative review and sample counts, and a 26-week review activity heatmap.
-
-Extract the Windows x64 ZIP and run **Sentinel1OilSpillReviewer.exe**. Keep **_internal** beside the executable.
